@@ -4,7 +4,13 @@ Add a Buy button, an inline Checkout or a Deadline timer. Sellers need a Plandal
 
 ## Install
 
-Download [wondercms-plandalf-1.0.0.zip](https://github.com/plandalf/wondercms-plandalf/releases/download/v1.0.0/wondercms-plandalf-1.0.0.zip). Extract the wondercms-plandalf folder into plugins. Open Settings > Plugins and choose Plandalf settings at the top. Tested with WonderCMS 3.7.2 and PHP 8.4.19.
+In Settings > Plugins, paste this address into Custom module, click Add, then click Install on the Plandalf card.
+
+```
+https://raw.githubusercontent.com/plandalf/wondercms-plandalf/main/wcms-modules.json
+```
+
+Or download [wondercms-plandalf-1.0.0.zip](https://github.com/plandalf/wondercms-plandalf/releases/download/v1.0.0/wondercms-plandalf-1.0.0.zip) and extract the wondercms-plandalf folder into plugins. Open Settings > Plugins and choose Plandalf settings at the top. Tested with WonderCMS 3.7.2 and PHP 8.4.19.
 
 ## Use
 
